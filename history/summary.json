@@ -4,7 +4,7 @@
     "url": "https://aether.dhruvaldarji.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/aether.dhruvaldarji.com.ico",
     "slug": "aether",
-    "status": "up",
+    "status": "down",
     "uptime": "97.81%",
     "uptimeDay": "62.93%",
     "uptimeWeek": "93.96%",
@@ -12,7 +12,7 @@
     "uptimeYear": "97.81%",
     "time": 393,
     "timeDay": 386,
-    "timeWeek": 381,
+    "timeWeek": 382,
     "timeMonth": 393,
     "timeYear": 393,
     "dailyMinutesDown": {
