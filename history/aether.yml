@@ -1,7 +1,7 @@
 url: https://aether.dhruvaldarji.com/health
-status: down
-code: 503
-responseTime: 5185
-lastUpdated: 2026-12-16T09:03:30.773Z
+status: up
+code: 200
+responseTime: 489
+lastUpdated: 2026-12-16T09:08:12.454Z
 startTime: 2026-11-12T20:29:50.860Z
 generator: Upptime <https://github.com/upptime/upptime>
