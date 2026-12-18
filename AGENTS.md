@@ -1,7 +1,20 @@
-# Repository rules
+# aether-status
 
-## Before you open a PR
+This Upptime repository publishes service availability and response times.
 
-- **Commit, branch, and PR metadata.** Use a Conventional Commit such as `docs(status): document merge checks` with a `Refs: AET-3675` footer. Check with `git log origin/main..HEAD --format=%B`. Use `<type>/AET-<n>-<slug>`, a title of `<type>(<scope>): <summary> (AET-<n>)`, and an exact standalone `Refs: AET-<n>` body line. Types are `feat`, `fix`, `chore`, `docs`, `spec`, and `test`. A passing example is `docs/AET-3675-document-merge-checks`, `docs(status): document merge checks (AET-3675)`, and `Refs: AET-3675`. Check locally with `git branch --show-current` and compare the proposed title and body to this example.
-- **Status verification.** Use `bash scripts/verify.sh` with Python 3 and PyYAML. A passing run parses the workflow YAML and confirms that both schedules match `.upptimerc.yml`.
-- **Devin Review and threads.** Request review with `gh pr comment --body '/devin review'`. Use `gh pr view --json headRefOid,statusCheckRollup` to confirm the current head has a successful, completed analysis. A skipped review fails the factory gate. Reply to each review thread with the fix commit, linked follow-up, or reason for rejection. Resolve the threads and batch fixes into one push. A passing PR has zero unresolved threads and green `gh pr checks --required`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first commit in a session.
+Reviewers use [REVIEW.md](REVIEW.md).
+
+## Commands
+
+- Check the change with `bash scripts/verify.sh` with Python 3 and PyYAML.
+- Before pushing, check the proposed PR with `bun scripts/pr-check.ts`. The contributor guide shows the arguments.
+
+## Hard rules
+
+- Work from a Paperclip task and read the governing spec first. Start with [Uptime schedule spec](_bmad-output/specs/spec-uptime-schedule/SPEC.md).
+- Change `main` through a pull request. Agents may edit `.github/workflows/` through a pull request.
+- Keep secrets and personal data out of git. Use the repo’s existing secret configuration.
+- Use the repository’s release path. Deployment belongs to the operator or its release automation.
+- Change monitor configuration in `.upptimerc.yml`. Keep generated status data and pages owned by Upptime.
+- The verification script validates YAML and checks the workflow schedules against the configuration.
