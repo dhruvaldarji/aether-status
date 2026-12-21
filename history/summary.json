@@ -4,17 +4,17 @@
     "url": "https://aether.dhruvaldarji.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/aether.dhruvaldarji.com.ico",
     "slug": "aether",
-    "status": "down",
+    "status": "up",
     "uptime": "98.69%",
-    "uptimeDay": "98.10%",
+    "uptimeDay": "98.06%",
     "uptimeWeek": "99.46%",
     "uptimeMonth": "98.45%",
     "uptimeYear": "98.69%",
-    "time": 559,
-    "timeDay": 2287,
-    "timeWeek": 1422,
-    "timeMonth": 578,
-    "timeYear": 559,
+    "time": 556,
+    "timeDay": 2125,
+    "timeWeek": 1376,
+    "timeMonth": 575,
+    "timeYear": 556,
     "dailyMinutesDown": {
       "2026-11-12": 14,
       "2026-11-16": 10,
@@ -26,7 +26,7 @@
       "2026-12-16": 5,
       "2026-12-18": 1,
       "2026-12-20": 37,
-      "2026-12-21": 10
+      "2026-12-21": 11
     }
   }
 ]
